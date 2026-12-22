@@ -391,7 +391,6 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
     <li><a href="#" onclick="showPage('pricing');return false;" id="nl-pricing">Pricing</a></li>
     <li><a href="#" onclick="showPage('cases');return false;" id="nl-cases">Case Studies</a></li>
     <li><a href="/studio/" id="nl-studio">Studio</a></li>
-    <li><a href="#" onclick="showPage('resources');return false;" id="nl-resources">Resources</a></li>
     <li><a href="#" onclick="showPage('contact');return false;" id="nl-contact">Contact</a></li>
   </ul>
   <div class="nav-right">
@@ -410,7 +409,6 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
   <a href="#" onclick="showPage('pricing');toggleMenu();return false;">Pricing</a>
   <a href="#" onclick="showPage('cases');toggleMenu();return false;">Case Studies</a>
   <a href="/studio/">IP Architech™ Studio</a>
-  <a href="#" onclick="showPage('resources');toggleMenu();return false;">Resources</a>
   <a href="#" onclick="showPage('contact');toggleMenu();return false;">Contact</a>
   <button class="m-cta" onclick="showPage('home');toggleMenu();setTimeout(()=>document.getElementById('audit').scrollIntoView({behavior:'smooth'}),100);">Free IP Audit</button>
 </div>
@@ -561,7 +559,6 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
       <a href="#" onclick="showPage('pricing');return false;">Pricing</a>
       <a href="#" onclick="showPage('cases');return false;">Case Studies</a>
       <a href="/studio/">IP Architech™ Studio</a>
-      <a href="#" onclick="showPage('resources');return false;">Resources</a>
       <a href="#" onclick="showPage('contact');return false;">Contact</a>
     </div>
     <div class="footer-copy">© 2026 IP Architech™ · Not legal or financial advice</div>
@@ -826,8 +823,44 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
   <div class="pricing-hero">
     <div class="section-label">Pricing</div>
     <h1 class="hero-h1" style="font-size:clamp(44px,7vw,84px);">Simple, transparent<br><em>pricing.</em></h1>
-    <p class="section-sub" style="margin-top:20px;">Choose the level of IP infrastructure that fits your business. No legal fees. No hourly billing. Pure digital systems.</p>
+    <p class="section-sub" style="margin-top:20px;">Start small, then build the full system. No legal fees. No hourly billing. Pure digital systems.</p>
   </div>
+
+  <section style="padding-top:0;padding-bottom:0">
+    <div class="section-label">Start here</div>
+    <div class="pricing-grid reveal" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+      <div class="price-card">
+        <div class="price-tier">Entry</div>
+        <div class="price-name">Seven-Day IP Organization Sprint</div>
+        <div class="price-tagline">A guided 7-day sprint to find, list and organize every IP asset your business already owns</div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li>Daily steps you can finish in under an hour</li>
+          <li>IP asset inventory template</li>
+          <li>Renewal and deadline checklist</li>
+          <li>One-time payment, not a subscription</li>
+        </ul>
+        <div class="price-amount">$19<span>/one-time</span></div>
+        <div style="height:16px"></div>
+        <a href="#" class="price-btn" onclick="showPage('contact');return false;">Start the Sprint →</a>
+      </div>
+      <div class="price-card">
+        <div class="price-tier">Assessment</div>
+        <div class="price-name">IP Readiness Audit</div>
+        <div class="price-tagline">A personalized review of your IP assets with a written action plan</div>
+        <div class="price-divider"></div>
+        <ul class="price-features">
+          <li>Personalized IP Readiness report</li>
+          <li>Gaps, renewals and risks flagged</li>
+          <li>Prioritized 30-day action plan</li>
+          <li>Credited toward Foundation if you upgrade within 30 days</li>
+        </ul>
+        <div class="price-amount">$250<span>/one-time</span></div>
+        <div style="height:16px"></div>
+        <a href="#" class="price-btn" onclick="showPage('contact');return false;">Get Your Audit →</a>
+      </div>
+    </div>
+  </section>
 
   <section style="padding-top:0">
     <div class="pricing-grid reveal">
@@ -843,7 +876,7 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
           <li>Digital Asset Organization System</li>
           <li>Email support</li>
         </ul>
-        <div class="price-amount">$$<span>/one-time</span></div>
+        <div class="price-amount">$1,500<span>/one-time</span></div>
         <div style="height:16px"></div>
         <a href="#" class="price-btn" onclick="showPage('contact');return false;">Get Started →</a>
       </div>
@@ -861,7 +894,7 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
           <li>Lender-Ready IP Packaging</li>
           <li>Priority support</li>
         </ul>
-        <div class="price-amount">$$$<span>/one-time</span></div>
+        <div class="price-amount">$3,500<span>/one-time</span></div>
         <div style="height:16px"></div>
         <a href="#" class="price-btn" onclick="showPage('contact');return false;">Get Started →</a>
       </div>
@@ -878,9 +911,9 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
           <li>Quarterly IP review</li>
           <li>Dedicated support</li>
         </ul>
-        <div class="price-amount" style="font-size:32px;padding-top:8px;">Custom<span> quote</span></div>
+        <div class="price-amount" style="font-size:32px;padding-top:8px;"><span style="font-size:14px;">from </span>$7,500</div>
         <div style="height:16px"></div>
-        <a href="#" class="price-btn" onclick="showPage('contact');return false;">Request Pricing →</a>
+        <a href="#" class="price-btn" onclick="showPage('contact');return false;">Book a Scoping Call →</a>
       </div>
     </div>
     <p style="text-align:center;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:0.12em;color:var(--muted);margin-top:28px;">All systems are digital tools and templates only · Not legal or financial services</p>
