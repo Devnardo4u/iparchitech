@@ -387,13 +387,11 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
   <ul class="nav-links">
     <li><a href="#" onclick="showPage('home');return false;" id="nl-home">Home</a></li>
     <li><a href="#" onclick="showPage('about');return false;" id="nl-about">About</a></li>
-    <li><a href="#" onclick="showPage('education');return false;" id="nl-education">Higher Ed</a></li>
     <li><a href="#" onclick="showPage('services');return false;" id="nl-services">Services</a></li>
     <li><a href="#" onclick="showPage('pricing');return false;" id="nl-pricing">Pricing</a></li>
     <li><a href="#" onclick="showPage('cases');return false;" id="nl-cases">Case Studies</a></li>
     <li><a href="/studio/" id="nl-studio">Studio</a></li>
     <li><a href="#" onclick="showPage('resources');return false;" id="nl-resources">Resources</a></li>
-    <li><a href="#" onclick="showPage('shield');return false;" id="nl-shield">IP Shield</a></li>
     <li><a href="#" onclick="showPage('contact');return false;" id="nl-contact">Contact</a></li>
   </ul>
   <div class="nav-right">
@@ -413,7 +411,6 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
   <a href="#" onclick="showPage('cases');toggleMenu();return false;">Case Studies</a>
   <a href="/studio/">IP Architech™ Studio</a>
   <a href="#" onclick="showPage('resources');toggleMenu();return false;">Resources</a>
-  <a href="#" onclick="showPage('shield');toggleMenu();return false;">IP Shield</a>
   <a href="#" onclick="showPage('contact');toggleMenu();return false;">Contact</a>
   <button class="m-cta" onclick="showPage('home');toggleMenu();setTimeout(()=>document.getElementById('audit').scrollIntoView({behavior:'smooth'}),100);">Free IP Audit</button>
 </div>
@@ -506,46 +503,6 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
     <p style="font-family:'DM Mono',monospace;font-size:9px;color:#52506A;margin-top:16px;letter-spacing:0.12em;">Sample data shown · Your custom dashboard built with your actual IP assets</p>
   </section>
 
-  <!-- IP SHIELD TEASER -->
-  <section style="background:var(--bg);position:relative;overflow:hidden;">
-    <div style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 50%,rgba(217,79,79,0.05) 0%,transparent 65%);"></div>
-    <div style="position:relative;z-index:2;">
-      <div class="reveal" style="text-align:center;margin-bottom:52px;">
-        <div class="section-label" style="justify-content:center;">IP Risk Defense</div>
-        <h2 class="section-h2" style="text-align:center;">What happens when someone<br>comes after your <em>IP?</em></h2>
-        <p class="section-sub" style="text-align:center;margin:16px auto 0;">IP litigation isn't just a legal problem — it's a financial emergency. The average IP lawsuit costs <strong style="color:var(--white);">$500K–$5M+</strong> before a verdict. Most small businesses never recover.</p>
-      </div>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin-bottom:48px;" class="reveal">
-        <div style="background:var(--card);padding:32px 28px;text-align:center;">
-          <div style="font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:300;color:#E05C5C;line-height:1;">$500K</div>
-          <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-top:8px;">Average Troll Defense Cost</div>
-        </div>
-        <div style="background:var(--card2);padding:32px 28px;text-align:center;border-top:2px solid var(--gold);">
-          <div style="font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:300;color:#E05C5C;line-height:1;">$5M+</div>
-          <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-top:8px;">Full Infringement Litigation</div>
-        </div>
-        <div style="background:var(--card);padding:32px 28px;text-align:center;">
-          <div style="font-family:'Cormorant Garamond',serif;font-size:48px;font-weight:300;color:#E05C5C;line-height:1;">87%</div>
-          <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-top:8px;">Of Small Businesses Unprotected</div>
-        </div>
-      </div>
-      <div style="background:rgba(200,169,110,0.06);border:1px solid rgba(200,169,110,0.2);padding:40px 48px;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap;" class="reveal">
-        <div style="max-width:560px;">
-          <div class="section-label">IP Risk Defense Bundle</div>
-          <h3 style="font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3.5vw,36px);font-weight:300;color:var(--white);line-height:1.2;margin-bottom:12px;">$1M–$10M IP litigation coverage.<br>Integrated into your <em>IP strategy.</em></h3>
-          <p style="font-size:13px;line-height:1.85;color:var(--muted2);">As part of your IP Risk Assessment, we identify your litigation exposure and connect you with defense-grade coverage — so if an infringer or troll ever comes after you, you're not facing it alone or unprotected.</p>
-          <div style="display:flex;gap:20px;flex-wrap:wrap;margin-top:20px;">
-            <span style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:0.12em;color:var(--gold-dim);display:flex;align-items:center;gap:6px;"><span style="color:var(--gold);">✦</span> Troll Defense</span>
-            <span style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:0.12em;color:var(--gold-dim);display:flex;align-items:center;gap:6px;"><span style="color:var(--gold);">✦</span> Infringement Defense</span>
-            <span style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:0.12em;color:var(--gold-dim);display:flex;align-items:center;gap:6px;"><span style="color:var(--gold);">✦</span> Attorney & Court Fees</span>
-            <span style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:0.12em;color:var(--gold-dim);display:flex;align-items:center;gap:6px;"><span style="color:var(--gold);">✦</span> Settlement Costs</span>
-          </div>
-        </div>
-        <button class="btn-primary" onclick="showPage('shield')">Learn About IP Shield →</button>
-      </div>
-    </div>
-  </section>
-
   <!-- QUIZ -->
   <section id="audit">
     <div class="quiz-wrap">
@@ -602,7 +559,6 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
       <a href="#" onclick="showPage('about');return false;">About</a>
       <a href="#" onclick="showPage('services');return false;">Services</a>
       <a href="#" onclick="showPage('pricing');return false;">Pricing</a>
-      <a href="#" onclick="showPage('shield');return false;">IP Shield</a>
       <a href="#" onclick="showPage('cases');return false;">Case Studies</a>
       <a href="/studio/">IP Architech™ Studio</a>
       <a href="#" onclick="showPage('resources');return false;">Resources</a>
@@ -928,15 +884,7 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
       </div>
     </div>
     <p style="text-align:center;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:0.12em;color:var(--muted);margin-top:28px;">All systems are digital tools and templates only · Not legal or financial services</p>
-    <!-- IP SHIELD ADD-ON -->
-    <div style="margin-top:48px;background:rgba(217,79,79,0.05);border:1px solid rgba(217,79,79,0.2);padding:40px 44px;display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap;" class="reveal">
-      <div>
-        <div style="font-family:'DM Mono',monospace;font-size:8px;letter-spacing:0.22em;text-transform:uppercase;color:#E05C5C;margin-bottom:12px;display:flex;align-items:center;gap:10px;"><span style="display:inline-block;width:14px;height:1px;background:#E05C5C;"></span>Add-On · IP Risk Defense Bundle</div>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,32px);font-weight:300;color:var(--white);line-height:1.2;margin-bottom:10px;">$1M–$10M IP Litigation Coverage<br>available with any <em>package.</em></h3>
-        <p style="font-size:13px;line-height:1.8;color:var(--muted2);max-width:520px;">As part of your IP Risk Assessment, we identify your litigation exposure and guide you through securing defense-grade IP coverage — integrated into your overall strategy. Troll defense, infringement defense, attorney fees, court costs, and settlement costs.</p>
-      </div>
-      <button class="btn-primary" onclick="showPage('shield')" style="white-space:nowrap;flex-shrink:0;">Learn About IP Shield →</button>
-    </div>
+    <p style="text-align:center;font-size:13px;line-height:1.8;color:var(--muted2);margin-top:28px;">Need IP insurance? I can introduce you to a licensed insurance broker. IP Architech&trade; doesn't sell insurance or earn commissions on policies.</p>
   </section>
 
   <section class="cta-band alt-bg">
