@@ -1054,12 +1054,12 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
       <div class="contact-info">
         <div>
           <div class="contact-item-lbl">Email</div>
-          <div class="contact-item-val">hello@iparchitech.co</div>
+          <div class="contact-item-val"><a href="mailto:leo@iparchitech.com" style="color:inherit">leo@iparchitech.com</a></div>
         </div>
         <div>
           <div class="contact-item-lbl">Book a Call</div>
           <div class="contact-item-val" style="font-size:16px;color:var(--muted2);">Schedule a 30-minute discovery call to discuss your IP needs and which systems are the right fit.</div>
-          <button class="btn-primary" style="margin-top:16px;">Book a Call →</button>
+          <a class="btn-primary" style="margin-top:16px;display:inline-block;text-decoration:none" href="mailto:leo@iparchitech.com?subject=Discovery%20call%20request&body=Hi%20Leo%2C%20I%27d%20like%20to%20book%20a%2030-minute%20discovery%20call.%20Times%20that%20work%20for%20me%3A%20">Book a Call →</a>
         </div>
         <div>
           <div class="contact-item-lbl">Support Hours</div>
@@ -1081,7 +1081,12 @@ footer{border-top:1px solid var(--border);padding:40px 60px;display:flex;justify
           <div class="form-group"><label class="form-label">Email</label><input class="form-input" type="email" placeholder="your@email.com"></div>
           <div class="form-group"><label class="form-label">Business Name</label><input class="form-input" type="text" placeholder="Your business name"></div>
           <div class="form-group"><label class="form-label">How Can We Help?</label><textarea class="form-textarea" placeholder="Tell us about your business and what you're looking to accomplish..."></textarea></div>
-          <button class="btn-primary" style="width:100%">Send Message →</button>
+          <button class="btn-primary" style="width:100%" onclick="sendContactMail(this)">Send Message →</button>
+          <script>
+          function sendContactMail(b){var f=b.closest('.contact-form');var v=[...f.querySelectorAll('input,textarea')].map(e=>e.value.trim());
+          var body='Name: '+v[0]+' '+v[1]+'\nEmail: '+v[2]+'\nBusiness: '+v[3]+'\n\n'+v[4];
+          location.href='mailto:leo@iparchitech.com?subject='+encodeURIComponent('Website message from '+(v[0]||'a visitor'))+'&body='+encodeURIComponent(body);}
+          </script>
         </div>
       </div>
     </div>
